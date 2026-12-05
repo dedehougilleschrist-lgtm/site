@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Export &amp; Authenticité — Galerie Houéda</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="topbar" id="topbarText"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="Logo Galerie Houéda" class="brand-logo" />
+        <span>
+          <span class="brand-name">Galerie Houéda</span>
+          <span class="brand-sub" data-i18n="brandSub"></span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="catalogue.html" data-i18n="navCatalog">Catalogue</a></li>
+          <li><a href="export.html" class="active" data-i18n="navExport">Export &amp; Authenticité</a></li>
+          <li><a href="artistes.html" data-i18n="navArtists">Artistes</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Sur-mesure</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <select id="langSelect" class="select-pill" aria-label="Langue"><option value="fr">FR</option><option value="en">EN</option></select>
+        <select id="currencySelect" class="select-pill" aria-label="Devise"><option value="EUR">EUR (€)</option><option value="USD">USD ($)</option><option value="XOF">FCFA</option></select>
+        <button type="button" class="cart-btn" id="openCartBtn"><span data-i18n="cartBtn">Panier</span><span class="cart-count" id="cartCount">0</span></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow" data-i18n="expBannerEyebrow"></span>
+        <h1 data-i18n="expBannerTitle"></h1>
+        <p data-i18n="expBannerDesc"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-num">01</span><h3 data-i18n="step1Title"></h3><p data-i18n="step1Desc"></p></article>
+          <article class="step-card"><span class="step-num">02</span><h3 data-i18n="step2Title"></h3><p data-i18n="step2Desc"></p></article>
+          <article class="step-card"><span class="step-num">03</span><h3 data-i18n="step3Title"></h3><p data-i18n="step3Desc"></p></article>
+          <article class="step-card"><span class="step-num">04</span><h3 data-i18n="step4Title"></h3><p data-i18n="step4Desc"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Simulateur logistique</span>
+            <h2>Estimez vos frais d'expédition depuis Cotonou</h2>
+          </div>
+        </div>
+
+        <form class="estimator-box" id="estimatorForm">
+          <div class="estimator-grid">
+            <div class="field" style="margin:0;">
+              <label for="estCategory">Type d'œuvre</label>
+              <select id="estCategory">
+                <option value="painting">Peinture sur toile (caisse plate)</option>
+                <option value="sculpture">Sculpture / Bronze (caisse renforcée)</option>
+                <option value="textile">Textile / Tenture d'Abomey</option>
+              </select>
+            </div>
+            <div class="field" style="margin:0;">
+              <label for="estZone">Zone de destination</label>
+              <select id="estZone">
+                <option value="europe">Europe (France, Belgique, Suisse...)</option>
+                <option value="north_america">Amérique du Nord (USA, Canada)</option>
+                <option value="africa">Afrique / CEDEAO</option>
+                <option value="world">Reste du monde (Asie, Moyen-Orient...)</option>
+              </select>
+            </div>
+            <div>
+              <a href="catalogue.html" class="btn btn-primary" style="width:100%;">Choisir une œuvre</a>
+            </div>
+          </div>
+          <div class="estimator-result" id="estResult" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Questions fréquentes</span>
+            <h2>Douanes, authenticité et assurance</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Les œuvres contemporaines sont-elles autorisées à quitter le Bénin ?</summary>
+            <p>Oui. Toutes nos œuvres sont des créations contemporaines récentes, réalisées avec le consentement des artistes. Nous fournissons la facture commerciale et l'attestation de libre circulation requises par les services douaniers.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Que se passe-t-il si une œuvre est endommagée pendant le transport ?</summary>
+            <p>Chaque colis est couvert par une assurance transport tous risques à hauteur de 100 % de la valeur déclarée. Un constat photo à la réception permet un remboursement intégral ou une restauration prise en charge.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Y a-t-il des droits de douane à l'arrivée en Europe ou aux États-Unis ?</summary>
+            <p>Dans de nombreux pays (UE, Canada, USA), les œuvres d'art originales bénéficient de régimes douaniers réduits ou exonérés. Les éventuelles taxes locales d'importation sont réglées directement au transporteur à la livraison.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="font-family:var(--font-serif); font-size:1.5rem; color:#FFF;">Galerie Houéda</strong>
+          <p style="color:#D6D3D1; max-width:38ch; margin-top:0.6rem;" data-i18n="footerDesc"></p>
+        </div>
+        <div>
+          <strong style="color:#FFF;" data-i18n="footerNav">Navigation</strong>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+            <li><a href="catalogue.html" data-i18n="navCatalog">Catalogue</a></li>
+            <li><a href="artistes.html" data-i18n="navArtists">Artistes</a></li>
+            <li><a href="contact.html" data-i18n="navContact">Sur-mesure</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:#FFF;" data-i18n="footerLegal">Garanties</strong>
+          <ul class="footer-links">
+            <li><a href="export.html">Certificat d'authenticité</a></li>
+            <li><a href="contact.html">Espace décorateurs</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Galerie Houéda — Cotonou, Bénin</span>
+        <span data-i18n="footerNote"></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="cartDrawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <aside class="drawer">
+      <div class="drawer-head"><h2 id="cartDrawerTitle" data-i18n="cartTitle"></h2><button type="button" class="modal-close" style="position:static;" id="closeCartBtn" aria-label="Fermer le panier">✕</button></div>
+      <div class="drawer-content" id="cartItemsContainer"></div>
+      <div class="drawer-foot" id="cartFooter"></div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
